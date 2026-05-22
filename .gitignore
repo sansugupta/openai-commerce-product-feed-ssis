@@ -1,0 +1,21 @@
+*.secret
+*.key
+.env
+.env.*
+!.env.example
+
+# SSIS / Visual Studio
+bin/
+obj/
+*.dtproj.user
+*.suo
+*.user
+.vs/
+
+# Output files
+*.jsonl
+*.csv
+output/
+!samples/
+
+.DS_Store
